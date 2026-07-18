@@ -38,7 +38,7 @@ assets:
   - {seq: 3, role: markers, filename: assets/KR6n0019_003-T.markers.yaml, hash: 'sha256:641910e4d9b1e16efe578b01aa3954fdff3b3a5c6441f6b47377c085ab1778c0'}
   - {seq: 4, role: markers, filename: assets/KR6n0019_004-T.markers.yaml, hash: 'sha256:1a499f534b3cfd446bb8366dc7f095a48d4d325968f645c72b387a4d3936cd95'}
   - {seq: 5, role: markers, filename: assets/KR6n0019_005-T.markers.yaml, hash: 'sha256:9132196183d18af6b6031f9becf132f715f7b9d22b4c63e77b589b6dc1ea9390'}
-  - {seq: 6, role: markers, filename: assets/KR6n0019_006-T.markers.yaml, hash: 'sha256:1cfe5e411f05b1eae7bfd6e4ab6e39917bc388944eceb6eaaf24c5d3a32dd4a1'}
+  - {seq: 6, role: markers, filename: assets/KR6n0019_006-T.markers.yaml, hash: 'sha256:35c094605e9c047da4bcd67b0d3268bd2520eb909ad927b93c4159bb01ffa60c'}
   - {seq: 7, role: markers, filename: assets/KR6n0019_007-T.markers.yaml, hash: 'sha256:f3df88ae9a4e7f93a1f3f3efb08fc2c227de5c9e081caf3aa12a5a079003aa59'}
   - {seq: 8, role: markers, filename: assets/KR6n0019_008-T.markers.yaml, hash: 'sha256:3d725299d2bd3afc4999a97f4998fe57502887b5f14a373e54c9a2a145ca7e71'}
   - {seq: 9, role: markers, filename: assets/KR6n0019_009-T.markers.yaml, hash: 'sha256:3314c93ab7ad4ba01d891ba562cc1e01d12e9672c99c3347e683a4224ce98c6b'}
@@ -355,4 +355,4 @@ metadata:
     path: data/tls/KR6n0019.xml
   edition:
     short: T
-hash: sha256:04350455ddb891f7803f0d0b8d1045870bbc531ff953bd193005fff886b1637e
+hash: sha256:554a55798a6cc1ac275971b5cdd99a1511753f9ff44dd69c3be81ae7db8d6d1f

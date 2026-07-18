@@ -9852,6 +9852,7 @@ markers:
   - {type: punctuation, offset: 12707, content: ム, id: ''}
   - {type: punctuation, offset: 12707, content: ), id: ''}
   - {type: punctuation, offset: 12707, content: ト, id: ''}
+  - {type: voice, offset: 12707, length: 0, name: note, id: n1}
   - {type: punctuation, offset: 12710, content: 。, id: ''}
   - {type: 'tls:seg', offset: 12710, content: '', id: KR6n0019_T_006-0658c16.s1451}
   - {type: punctuation, offset: 12711, content: (, id: ''}
@@ -9859,6 +9860,7 @@ markers:
   - {type: punctuation, offset: 12711, content: ン, id: ''}
   - {type: punctuation, offset: 12711, content: ), id: ''}
   - {type: punctuation, offset: 12711, content: ト, id: ''}
+  - {type: voice, offset: 12711, length: 0, name: note, id: n2}
   - {type: punctuation, offset: 12716, content: 。, id: ''}
   - {type: 'tls:seg', offset: 12716, content: '', id: KR6n0019_T_006-0658c16.s1452}
   - {type: punctuation, offset: 12722, content: 。, id: ''}
@@ -14196,4 +14198,4 @@ markers:
   - {type: punctuation, offset: 18113, content: 。, id: ''}
   - {type: 'tls:seg', offset: 18113, content: '', id: KR6n0019_T_006-0658c16.s2122}
   back: []
-hash: sha256:1cfe5e411f05b1eae7bfd6e4ab6e39917bc388944eceb6eaaf24c5d3a32dd4a1
+hash: sha256:35c094605e9c047da4bcd67b0d3268bd2520eb909ad927b93c4159bb01ffa60c
